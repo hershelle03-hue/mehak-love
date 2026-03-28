@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Mehak ❤️</title>
+  <style>
+    body {
+      text-align: center;
+      background: black;
+      color: white;
+      font-family: Arial;
+      overflow: hidden;
+    }
+    h1 {
+      margin-top: 20%;
+      font-size: 40px;
+    }
+    p {
+      font-size: 20px;
+    }
+    .heart {
+      position: absolute;
+      color: red;
+      animation: fall 5s linear infinite;
+    }
+    @keyframes fall {
+      0% { top: -10%; }
+      100% { top: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>Hey Mehak ❤️</h1>
+<p>
+I don’t know how to say everything in words...  
+but you really mean a lot to me.  
+From the moment I met you, something felt special.  
+
+Bas itna kehna hai…  
+I like you a lot 💕
+</p>
+
+<script>
+  function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 20 + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 5000);
+  }
+
+  setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
